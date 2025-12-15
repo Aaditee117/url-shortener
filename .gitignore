@@ -1,0 +1,7 @@
+*.db
+*.pyc
+*.pyo
+*~
+*.orig
+*.sqlite
+shorty/local_settings.py
